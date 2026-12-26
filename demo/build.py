@@ -21,6 +21,12 @@ sys.path[:0] = [str(HERE), str(WEB)]
 os.environ["DJANGO_SETTINGS_MODULE"] = "demo_settings"
 
 NOTE = "Demo with sample data. The full app runs on Django, PostgreSQL and MinIO."
+# In the page itself, because the host is unknown. It must come before the scripts and styles it controls.
+META = """
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; \
+style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://www.youtube.com https://en.wikipedia.org; \
+object-src 'none'; base-uri 'self'; form-action 'self'">"""
 VISITOR = "ben"  # seed_demo's part-way joiner
 NOT_STARTED, VIEWED, COMPLETED, LOCKED = "not_started", "viewed", "completed", "locked"
 
@@ -106,6 +112,7 @@ def page(html, path, kind, material="", templates=()):
     html = html.replace('<form method="post">', '<form data-action="quiz">')
     html = swap(r'<html lang="en">', f'<html lang="en" class="demo-pending" data-root="{root}">', html)
     html = swap(r"<body>", f'<body data-page="{kind}" data-material="{material}">', html)
+    html = swap(r'<meta charset="utf-8">', '<meta charset="utf-8">' + META, html)
     html = swap(r"</head>", """\
   <link rel="icon" href="/demo/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/demo/demo.css">
