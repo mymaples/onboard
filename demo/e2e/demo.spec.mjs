@@ -161,6 +161,29 @@ test("following the tip passes both quizzes", async ({ page }) => {
   }
 });
 
+test("an older answer list kept by the browser doesn't change the score", async ({ page }) => {
+  const older = MATERIALS.map((m) => m.quiz
+    ? { ...m, quiz: { ...m.quiz, answers: Object.fromEntries(Object.entries(m.quiz.answers).map(([q, c]) => [q, c + 1])) } } : m);
+  await page.route("**/demo/data.js", (route) => route.fulfill({ contentType: "text/javascript",
+    body: `export const MATERIALS = ${JSON.stringify(older)};\nexport const START = ${JSON.stringify(START)};` }));
+  await begin(page);
+  await page.goto("material/5/quiz/");
+  await answer(page, 5, 4);
+  await expect(page.getByRole("heading")).toContainText("100%");
+});
+
+test("an older quiz page kept by the browser, without its own answers, still gives a score", async ({ page }) => {
+  await page.route("**/material/5/quiz/", async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({ response, body: (await response.text()).replace(/ data-answers='[^']*'/, "") });
+  });
+  await begin(page);
+  await page.goto("material/5/quiz/");
+  await expect(page.locator("[data-answers]")).toHaveCount(0);
+  await answer(page, 5, 4);
+  await expect(page.getByRole("heading")).toContainText("100%");
+});
+
 test("a failed retake keeps the completed state", async ({ page }) => {
   await begin(page, { ...START, 5: { status: "completed", score: 100, passed: true } });
   await page.goto("material/5/");

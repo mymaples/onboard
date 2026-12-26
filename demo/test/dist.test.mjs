@@ -107,6 +107,15 @@ test("the first choice is right in every quiz question, and only the quiz pages 
   for (const page of PAGES) assert.equal(count(read(page), TIP), page.includes("/quiz/") ? 1 : 0, page);
 });
 
+test("each quiz page carries its own answers", async () => {
+  const { MATERIALS } = await loadData();
+  for (const { id, quiz } of MATERIALS.filter((m) => m.quiz)) {
+    const [, answers] = read(`material/${id}/quiz/index.html`).match(/<form data-action="quiz" data-answers='([^']+)'>/) ?? [];
+    assert.ok(answers, `material ${id}`);
+    assert.deepEqual(JSON.parse(answers), quiz.answers);
+  }
+});
+
 test("a new visitor starts part-way, as Ben", async () => {
   const { START } = await loadData();
   assert.deepEqual(START, {

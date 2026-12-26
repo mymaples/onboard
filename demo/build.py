@@ -110,7 +110,6 @@ def page(html, path, kind, material="", templates=()):
     html = re.sub(r'\s*<input type="hidden" name="csrfmiddlewaretoken"[^>]*>', "", html)
     html = html.replace('<form method="post" action="/logout/"', '<form data-action="logout"')
     html = re.sub(r'<form method="post" action="/material/\d+/complete/"', '<form data-action="complete"', html)
-    html = html.replace('<form method="post">', '<form data-action="quiz">')
     html = html.replace(" allow-presentation", "")  # Safari doesn't know it and logs an error on every page with a frame
     html = swap(r'<html lang="en">', f'<html lang="en" class="demo-pending" data-root="{root}">', html)
     html = swap(r"<body>", f'<body data-page="{kind}" data-material="{material}">', html)
@@ -190,6 +189,9 @@ def build_pages(app):
             quiz = app.get(url + "quiz/")
             intro = one(r"<p[^>]*>Choose one answer per question\.</p>", quiz)
             quiz = quiz.replace(intro, f'{intro}\n    <p class="demo-tip">{TIP}</p>')
+            # In the page itself: a browser may still hold a data.js from before the questions changed.
+            answers = json.dumps(app.quiz_answers(m))
+            quiz = swap(r'<form method="post">', f"<form data-action=\"quiz\" data-answers='{answers}'>", quiz)
             failed = app.client.post(url + "quiz/", {}).content.decode()
             right = {f"q{q}": c for q, c in app.quiz_answers(m).items()}
             passed = app.client.post(url + "quiz/", right).content.decode()

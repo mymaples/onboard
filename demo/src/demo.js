@@ -109,7 +109,13 @@ const actions = {
   quiz(form) {
     const saved = store.load();
     const answers = Object.fromEntries([...new FormData(form)].map(([name, choice]) => [name.slice(1), choice])); // q12 -> 12
-    const result = submitQuiz(MATERIALS, saved.progress, id, answers);
+    // Marked with the page's own answers, so they always belong to the questions shown (see build.py).
+    // A page the browser kept from before they were added has none: data.js marks that one.
+    const { answers: right } = form.dataset;
+    const materials = right
+      ? MATERIALS.map((m) => (m.id === id ? { ...m, quiz: { ...m.quiz, answers: JSON.parse(right) } } : m))
+      : MATERIALS;
+    const result = submitQuiz(materials, saved.progress, id, answers);
     if (!result) return go(""); // locked again: reset in another tab
     store.save({ ...saved, progress: result.progress });
     showResult(result);
