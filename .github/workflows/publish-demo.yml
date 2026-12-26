@@ -1,0 +1,37 @@
+# Publishes the finished demo in demo/dist to https://mymaples.github.io/onboard/
+# whenever it changes on the static-demo branch. Nothing is built here:
+# rebuild with `npm run build` in demo/ and commit dist/ (see demo/README.md).
+name: Publish demo
+
+on:
+  push:
+    branches: [static-demo]
+    paths:
+      - "demo/dist/**"
+      - ".github/workflows/publish-demo.yml"
+
+permissions:
+  contents: read
+
+# One publish at a time; a running one is left to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: demo/dist
+      - id: deployment
+        uses: actions/deploy-pages@v5
