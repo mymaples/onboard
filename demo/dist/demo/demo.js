@@ -130,5 +130,9 @@ document.querySelector("[data-reset]").addEventListener("click", () => {
 addEventListener("pageshow", (event) => { if (event.persisted) location.reload(); });
 
 const elsewhere = show();
-if (typeof elsewhere === "string") location.replace(address(elsewhere));
-else page.classList.remove("demo-pending");
+if (typeof elsewhere === "string") {
+  document.querySelector("#pdfview")?.remove(); // or material.js starts loading a PDF on a page we are leaving
+  location.replace(address(elsewhere));
+} else {
+  page.classList.remove("demo-pending");
+}

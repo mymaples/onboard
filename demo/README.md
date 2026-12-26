@@ -56,6 +56,7 @@ Then:
 npm run build     # writes dist/, about 4 seconds, no Docker
 npm test          # rules, saved progress, built pages, comparison with Django
 npm run e2e       # the whole demo in Microsoft Edge, desktop and phone sizes
+                  # other browsers: see playwright.config.mjs
 ```
 
 Commit `dist/` together with your change.

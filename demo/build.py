@@ -110,6 +110,7 @@ def page(html, path, kind, material="", templates=()):
     html = html.replace('<form method="post" action="/logout/"', '<form data-action="logout"')
     html = re.sub(r'<form method="post" action="/material/\d+/complete/"', '<form data-action="complete"', html)
     html = html.replace('<form method="post">', '<form data-action="quiz">')
+    html = html.replace(" allow-presentation", "")  # Safari doesn't know it and logs an error on every page with a frame
     html = swap(r'<html lang="en">', f'<html lang="en" class="demo-pending" data-root="{root}">', html)
     html = swap(r"<body>", f'<body data-page="{kind}" data-material="{material}">', html)
     html = swap(r'<meta charset="utf-8">', '<meta charset="utf-8">' + META, html)

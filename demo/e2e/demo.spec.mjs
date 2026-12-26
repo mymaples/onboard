@@ -2,12 +2,19 @@ import { expect, test as base } from "@playwright/test";
 import { MATERIALS, START } from "../dist/demo/data.js";
 import { startServer } from "../serve.mjs";
 
+// Firefox's own remarks: downloads it cancelled because the page was left, and notes about its internals.
+// A file that is really missing is still caught below, by its response.
+const FIREFOX_NOTES = /status=2152398850|Loading failed for the|microtasks on this page was reordered|Layout was forced before/;
+
 // Every test also fails on any console error, script error or file that doesn't load.
 const test = base.extend({
   expectErrors: [false, { option: true }],
-  page: async ({ page, expectErrors }, use) => {
+  page: async ({ page, browserName, expectErrors }, use) => {
     const problems = [];
-    page.on("console", (m) => { if (["error", "warning"].includes(m.type())) problems.push(`console: ${m.text()}`); });
+    page.on("console", (m) => {
+      if (!["error", "warning"].includes(m.type()) || (browserName === "firefox" && FIREFOX_NOTES.test(m.text()))) return;
+      problems.push(`console: ${m.text()}`);
+    });
     page.on("pageerror", (e) => problems.push(`script: ${e.message}`));
     page.on("response", (r) => { if (r.status() >= 400) problems.push(`${r.status()}: ${r.url()}`); });
     // The two sample sites are replaced, so results don't depend on the network.
@@ -19,6 +26,8 @@ const test = base.extend({
 });
 
 const KEY = "onboard-demo-v1";
+/** Safari logs an error when a page is left while its PDF is still loading. Visitors don't see it. */
+const pdfLoaded = (page, pages) => expect(page.locator("#pdfview canvas")).toHaveCount(pages);
 const chip = (page) => page.locator(".topbar .chip");
 const done = { status: "completed", score: null, passed: null };
 const viewed = { ...done, status: "viewed" };
@@ -86,13 +95,13 @@ test("finishing the floor plan unlocks the handbook", async ({ page }) => {
   await expect(page.locator(".cl-sec-h .tag").first()).toHaveText("3 / 4 done");
   await page.getByRole("link", { name: /Employee handbook check/ }).click();
   await expect(page.getByRole("link", { name: "Take the quiz" })).toBeVisible();
-  await expect(page.locator("#pdfview canvas")).toHaveCount(2);
+  await pdfLoaded(page, 2);
 });
 
 test("a PDF must be scrolled to the end before it can be completed", async ({ page }) => {
   await begin(page, { ...START, 1: viewed });
   await page.getByRole("link", { name: /Welcome to Acme/ }).click();
-  await expect(page.locator("#pdfview canvas")).toHaveCount(3);
+  await pdfLoaded(page, 3);
   const button = page.getByRole("button", { name: "Mark complete" });
   await expect(button).toBeDisabled();
   await page.locator("#pdfview").evaluate((el) => el.scrollTo(0, el.scrollHeight));
@@ -125,6 +134,7 @@ test("the video and the web page open in their frames and can be completed", asy
 test("failing and then passing a quiz", async ({ page }) => {
   await begin(page);
   await page.getByRole("link", { name: /Passwords & phishing/ }).click();
+  await pdfLoaded(page, 2);
   await page.getByRole("link", { name: "Take the quiz" }).click();
   await answer(page, 5, 3);
   await expect(page.getByText("Not passed")).toBeVisible();
@@ -142,6 +152,7 @@ test("failing and then passing a quiz", async ({ page }) => {
 test("a failed retake keeps the completed state", async ({ page }) => {
   await begin(page, { ...START, 5: { status: "completed", score: 100, passed: true } });
   await page.goto("material/5/");
+  await pdfLoaded(page, 2);
   await page.getByRole("link", { name: "Retake quiz" }).click();
   await answer(page, 5, 0);
   await expect(page.getByRole("heading")).toContainText("0%");
@@ -243,6 +254,17 @@ test.describe("when the demo's script can't load", () => {
   });
 });
 
+test.describe("with JavaScript off", () => {
+  test.use({ javaScriptEnabled: false });
+  test("the page shows at once and says what it needs", async ({ page }) => {
+    await page.goto("login/");
+    await expect(page.getByRole("heading", { name: "Welcome Onboard" })).toBeVisible({ timeout: 1000 });
+    const message = page.locator(".demo-note noscript p"); // getByText skips noscript
+    await expect(message).toBeVisible();
+    await expect(message).toHaveText("This demo needs JavaScript.");
+  });
+});
+
 test("no page scrolls sideways", async ({ page }) => {
   await begin(page, { 1: done, 2: done, 3: done });
   for (const path of ["./", "login/", "material/1/", "material/2/", "material/3/", "material/4/", "material/4/quiz/", "material/6/"]) {
@@ -263,7 +285,7 @@ test("it also runs at the top of a site", async ({ page }) => {
     await page.getByRole("link", { name: /Office floor plan/ }).click();
     await page.getByRole("button", { name: "Mark complete" }).click();
     await page.getByRole("link", { name: /Employee handbook check/ }).click();
-    await expect(page.locator("#pdfview canvas")).toHaveCount(2);
+    await pdfLoaded(page, 2);
   } finally {
     server.close();
   }
