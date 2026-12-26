@@ -9,3 +9,7 @@
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;
   font-size:13px;color:var(--muted)}
 .demo-note p{margin:0}
+
+/* On the quiz pages, above the questions. */
+.demo-tip{margin:0 0 18px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;
+  font-size:14px;font-weight:600;color:var(--text)}

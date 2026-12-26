@@ -48,6 +48,7 @@ SECURITY_PAGES = [
 ]
 
 # (title, chapter, type, locked, extra fields, quiz questions [(text, [choices], correct index)])
+# The first choice is always the correct one: the static demo tells its visitors so (demo/build.py).
 MATERIALS = [
     ("Welcome to Acme Demo Co.", 1, Material.PDF, False, {"pdf": WELCOME_PAGES}, None),
     ("Office floor plan", 1, Material.IMAGE, False,
@@ -55,14 +56,14 @@ MATERIALS = [
     ("Meet the team (video)", 1, Material.VIDEO, False,
      {"url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ"}, None),
     ("Employee handbook check", 1, Material.PDF, True, {"pdf": HANDBOOK_PAGES}, [
-        ("What are the flexible core hours?", ["9:00 - 18:00", "10:00 - 16:00", "There are none"], 1),
-        ("How many days of annual leave do you get?", ["10", "14", "21"], 1),
-        ("Receipts must be submitted within…", ["7 days", "30 days", "90 days"], 1),
+        ("What are the flexible core hours?", ["10:00 - 16:00", "9:00 - 18:00", "There are none"], 0),
+        ("How many days of annual leave do you get?", ["14", "10", "21"], 0),
+        ("Receipts must be submitted within…", ["30 days", "7 days", "90 days"], 0),
     ]),
     ("Passwords & phishing basics", 2, Material.PDF, False, {"pdf": SECURITY_PAGES}, [
-        ("What should you use to manage passwords?", ["A notebook", "A password manager", "The same password everywhere"], 1),
-        ("An email link asks for your password. You…", ["Enter it quickly", "Report the email", "Reply with it"], 1),
-        ("MFA should be turned on…", ["Only for email", "Wherever it is offered", "Never"], 1),
+        ("What should you use to manage passwords?", ["A password manager", "A notebook", "The same password everywhere"], 0),
+        ("An email link asks for your password. You…", ["Report the email", "Enter it quickly", "Reply with it"], 0),
+        ("MFA should be turned on…", ["Wherever it is offered", "Only for email", "Never"], 0),
         ("Before clicking a link, you should…", ["Hover to check the address", "Forward it to a friend", "Click twice"], 0),
     ]),
     ("Phishing explained (further reading)", 2, Material.LINK, False, {"url": "https://en.wikipedia.org/wiki/Phishing"}, None),

@@ -25,9 +25,9 @@ export const MATERIALS = [
     "quiz": {
       "passMark": 80,
       "answers": {
-        "1": 2,
-        "2": 5,
-        "3": 8
+        "1": 1,
+        "2": 4,
+        "3": 7
       }
     }
   },
@@ -38,9 +38,9 @@ export const MATERIALS = [
     "quiz": {
       "passMark": 80,
       "answers": {
-        "4": 11,
-        "5": 14,
-        "6": 17,
+        "4": 10,
+        "5": 13,
+        "6": 16,
         "7": 19
       }
     }

@@ -21,6 +21,7 @@ sys.path[:0] = [str(HERE), str(WEB)]
 os.environ["DJANGO_SETTINGS_MODULE"] = "demo_settings"
 
 NOTE = "Demo with sample data. The full app runs on Django, PostgreSQL and MinIO."
+TIP = "Demo tip: the first choice is always the correct answer."  # true for every quiz in seed_demo
 # In the page itself, because the host is unknown. It must come before the scripts and styles it controls.
 META = """
   <meta name="robots" content="noindex">
@@ -187,6 +188,8 @@ def build_pages(app):
         if hasattr(m, "quiz"):
             card = r'<div class="card center".*?\n  </div>'
             quiz = app.get(url + "quiz/")
+            intro = one(r"<p[^>]*>Choose one answer per question\.</p>", quiz)
+            quiz = quiz.replace(intro, f'{intro}\n    <p class="demo-tip">{TIP}</p>')
             failed = app.client.post(url + "quiz/", {}).content.decode()
             right = {f"q{q}": c for q, c in app.quiz_answers(m).items()}
             passed = app.client.post(url + "quiz/", right).content.decode()

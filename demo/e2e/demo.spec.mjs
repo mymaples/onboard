@@ -149,6 +149,18 @@ test("failing and then passing a quiz", async ({ page }) => {
   expect((await rowStates(page))[4]).toBe("completed");
 });
 
+test("following the tip passes both quizzes", async ({ page }) => {
+  await begin(page);
+  await markComplete(page, 2); // unlocks the handbook quiz
+  for (const id of [4, 5]) {
+    await page.goto(`material/${id}/quiz/`);
+    await expect(page.getByText("Demo tip: the first choice is always the correct answer.")).toBeVisible();
+    for (const question of await page.getByRole("group").all()) await question.getByRole("radio").first().check();
+    await page.getByRole("button", { name: "Submit answers" }).click();
+    await expect(page.getByRole("heading")).toContainText("100%");
+  }
+});
+
 test("a failed retake keeps the completed state", async ({ page }) => {
   await begin(page, { ...START, 5: { status: "completed", score: 100, passed: true } });
   await page.goto("material/5/");

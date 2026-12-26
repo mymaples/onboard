@@ -94,6 +94,19 @@ test("every quiz question has an answer that is on the page", async () => {
   }
 });
 
+test("the first choice is right in every quiz question, and only the quiz pages say so", async () => {
+  const { MATERIALS } = await loadData();
+  for (const { id, quiz } of MATERIALS.filter((m) => m.quiz)) {
+    const html = read(`material/${id}/quiz/index.html`);
+    for (const [q, choice] of Object.entries(quiz.answers)) {
+      const [, first] = html.match(new RegExp(`name="q${q}" value="(\\d+)"`));
+      assert.equal(Number(first), choice, `material ${id}, question ${q}`);
+    }
+  }
+  const TIP = /<p class="demo-tip">Demo tip: the first choice is always the correct answer\.<\/p>/g;
+  for (const page of PAGES) assert.equal(count(read(page), TIP), page.includes("/quiz/") ? 1 : 0, page);
+});
+
 test("a new visitor starts part-way, as Ben", async () => {
   const { START } = await loadData();
   assert.deepEqual(START, {
