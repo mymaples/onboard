@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" class="demo-pending" data-root="../../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz — Employee handbook check</title>
+  <link rel="stylesheet" href="../../../static/css/app.css">
+  <link rel="icon" href="../../../demo/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../demo/demo.css">
+  <noscript><style>.demo-pending .wrap{visibility:visible;animation:none}</style></noscript>
+  <script type="module" src="../../../demo/demo.js"></script>
+</head>
+<body data-page="quiz" data-material="4">
+  <div class="wrap">
+  <header class="topbar" style="--p:0.833">
+  <span class="me">
+    <span class="avatar" aria-hidden="true">BO</span>
+    <span class="ident">
+      <span class="who">Ben Okafor</span>
+      <span class="mail">ben@example.com</span>
+    </span>
+  </span>
+  <span class="spacer"></span>
+  <span class="rail" aria-hidden="true"><i></i></span>
+  <span class="chip">
+    <svg class="mini" viewBox="0 0 22 22" aria-hidden="true"><circle class="trk" cx="11" cy="11" r="9"/><circle class="arc" cx="11" cy="11" r="9" pathLength="100"/></svg>
+    <span class="count">5 of 6 complete</span><span class="short" aria-hidden="true">5/6</span>
+  </span>
+  <form data-action="logout" class="m-0">
+    <button class="btn sm out" type="submit" aria-label="Log out">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span class="lbl">Log out</span>
+    </button>
+  </form>
+</header>
+  <div class="card">
+    <h1 class="title" style="font-size:26px;margin-bottom:8px">Quiz — <em>Employee handbook check</em></h1>
+    <p style="color:var(--muted);margin:0 0 18px">Choose one answer per question.</p>
+    <form data-action="quiz">
+        <fieldset style="border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px">
+          <legend style="font-weight:600;padding:0 6px">1. What are the flexible core hours?</legend>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q1" value="1" required
+                     style="width:auto;height:auto;margin:0">
+              9:00 - 18:00
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q1" value="2" required
+                     style="width:auto;height:auto;margin:0">
+              10:00 - 16:00
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q1" value="3" required
+                     style="width:auto;height:auto;margin:0">
+              There are none
+            </label>
+        </fieldset>
+        <fieldset style="border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px">
+          <legend style="font-weight:600;padding:0 6px">2. How many days of annual leave do you get?</legend>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q2" value="4" required
+                     style="width:auto;height:auto;margin:0">
+              10
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q2" value="5" required
+                     style="width:auto;height:auto;margin:0">
+              14
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q2" value="6" required
+                     style="width:auto;height:auto;margin:0">
+              21
+            </label>
+        </fieldset>
+        <fieldset style="border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px">
+          <legend style="font-weight:600;padding:0 6px">3. Receipts must be submitted within…</legend>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q3" value="7" required
+                     style="width:auto;height:auto;margin:0">
+              7 days
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q3" value="8" required
+                     style="width:auto;height:auto;margin:0">
+              30 days
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;font-weight:400;color:var(--text);margin:8px 0;cursor:pointer">
+              <input type="radio" name="q3" value="9" required
+                     style="width:auto;height:auto;margin:0">
+              90 days
+            </label>
+        </fieldset>
+      <div style="display:flex;justify-content:flex-end;gap:10px">
+        <a class="btn ghost" href="../../../material/4/">Cancel</a>
+        <button class="btn primary" type="submit">Submit answers</button>
+      </div>
+    </form>
+  </div>
+  </div>
+<footer class="demo-note">
+  <p>Demo with sample data. The full app runs on Django, PostgreSQL and MinIO.</p>
+  <noscript><p>This demo needs JavaScript.</p></noscript>
+  <button class="btn ghost sm" type="button" data-reset>Reset demo</button>
+</footer>
+<template id="t-chip-done">
+    <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    <span>All done<span class="sr-only"> · 6 of 6 complete</span></span>
+</template>
+<template id="t-pass">
+<div class="card center" style="text-align:center;margin-top:6vh">
+      <span class="tag done" style="margin:0 auto 12px">Passed</span>
+      <h1 class="title" style="font-size:30px">Nice work<br><em>100%</em></h1>
+      <p class="my-[18px]" style="color:var(--muted)">You needed 80% and passed. This item is complete.</p>
+      <a class="btn primary" href="../../../" style="width:100%;margin-top:18px">Back to checklist</a>
+  </div>
+</template>
+<template id="t-fail">
+<div class="card center" style="text-align:center;margin-top:6vh">
+      <span class="tag todo" style="margin:0 auto 12px">Not passed</span>
+      <h1 class="title" style="font-size:30px">You scored<br><em>0%</em></h1>
+      <p class="my-[18px]" style="color:var(--muted)">You need 80% to complete this item. You can retake it now.</p>
+      <a class="btn primary" href="../../../material/4/quiz/" style="width:100%;margin-top:18px">Retake quiz</a>
+      <a class="btn ghost" href="../../../material/4/" style="width:100%;margin-top:10px">Review material</a>
+  </div>
+</template>
+</body>
+</html>

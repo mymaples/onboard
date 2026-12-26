@@ -2,8 +2,16 @@
   "name": "onboard-static-demo",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
+    "build": ".venv\\Scripts\\python.exe build.py",
     "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
   }
 }

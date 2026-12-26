@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en" class="demo-pending" data-root="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your onboarding — Onboard</title>
+  <link rel="stylesheet" href="./static/css/app.css">
+  <link rel="icon" href="./demo/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./demo/demo.css">
+  <noscript><style>.demo-pending .wrap{visibility:visible;animation:none}</style></noscript>
+  <script type="module" src="./demo/demo.js"></script>
+</head>
+<body data-page="checklist" data-material="">
+  <div class="wrap">
+  <header class="topbar" style="--p:0.333">
+  <span class="me">
+    <span class="avatar" aria-hidden="true">BO</span>
+    <span class="ident">
+      <span class="who">Ben Okafor</span>
+      <span class="mail">ben@example.com</span>
+    </span>
+  </span>
+  <span class="spacer"></span>
+  <span class="rail" aria-hidden="true"><i></i></span>
+  <span class="chip">
+    <svg class="mini" viewBox="0 0 22 22" aria-hidden="true"><circle class="trk" cx="11" cy="11" r="9"/><circle class="arc" cx="11" cy="11" r="9" pathLength="100"/></svg>
+    <span class="count">2 of 6 complete</span><span class="short" aria-hidden="true">2/6</span>
+  </span>
+  <form data-action="logout" class="m-0">
+    <button class="btn sm out" type="submit" aria-label="Log out">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span class="lbl">Log out</span>
+    </button>
+  </form>
+</header>
+  <div class="card cl-banner">
+    <i class="cl-s1" aria-hidden="true"></i><i class="cl-s2" aria-hidden="true"></i>
+    <div>
+      <p class="kicker">New joiner onboarding</p>
+      <h1 class="title">Your onboarding <em>checklist</em></h1>
+      <p class="cl-lede">Work through each item. Some end with a short quiz.</p>
+    </div>
+    <ul class="cl-legend" aria-label="Status key">
+      <li><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Completed</li>
+      <li><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span>In progress</li>
+      <li><span class="mk is-new" aria-hidden="true"></span>Not started</li>
+      <li><span class="mk is-locked" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>Locked</li>
+    </ul>
+  </div>
+  <section class="cl-sec" aria-labelledby="ch1">
+    <div class="cl-sec-h">
+      <h2 id="ch1" class="title"><span class="kicker">Chapter 1</span>Internal information</h2>
+      <span class="cl-rule" aria-hidden="true"></span>
+      <span class="tag neutral">2 / 4 done</span>
+    </div>
+    <ul class="cl-rows">
+      <li>
+      <a href="./material/1/" class="tile cl-row type-pdf is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF</span>
+          <span class="headline">Welcome to Acme Demo Co.</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+      <li>
+      <a href="./material/2/" class="tile cl-row type-image">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Image</span>
+          <span class="headline">Office floor plan</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+      <li>
+      <a href="./material/3/" class="tile cl-row type-video is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Video</span>
+          <span class="headline">Meet the team (video)</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+      <li>
+      <div class="tile cl-row locked" aria-disabled="true">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Employee handbook check</span>
+        </span>
+        <span class="st is-locked"><span class="mk is-locked" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span>Locked · complete the rest of this chapter first</span></span>
+      </div>
+      </li>
+    </ul>
+  </section>
+  <section class="cl-sec" aria-labelledby="ch2">
+    <div class="cl-sec-h">
+      <h2 id="ch2" class="title"><span class="kicker">Chapter 2</span>Security awareness</h2>
+      <span class="cl-rule" aria-hidden="true"></span>
+      <span class="tag neutral">0 / 2 done</span>
+    </div>
+    <ul class="cl-rows">
+      <li>
+      <a href="./material/5/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Passwords &amp; phishing basics</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+      <li>
+      <a href="./material/6/" class="tile cl-row type-link">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Link</span>
+          <span class="headline">Phishing explained (further reading)</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+    </ul>
+  </section>
+  </div>
+  <script src="./static/js/checklist.js" defer></script>
+<footer class="demo-note">
+  <p>Demo with sample data. The full app runs on Django, PostgreSQL and MinIO.</p>
+  <noscript><p>This demo needs JavaScript.</p></noscript>
+  <button class="btn ghost sm" type="button" data-reset>Reset demo</button>
+</footer>
+<template id="t-chip-done">
+    <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    <span>All done<span class="sr-only"> · 6 of 6 complete</span></span>
+</template>
+<template id="t-congrats">
+<dialog id="congrats" class="card" aria-labelledby="congrats-title" aria-describedby="congrats-desc"
+          data-key="onboard-congrats-v2-3-6">
+    <div class="cg-emoji" aria-hidden="true">🎉</div>
+    <h2 id="congrats-title" class="title">Congratulations!</h2>
+    <p id="congrats-desc">You've completed all your onboarding materials.</p>
+    <form method="dialog"><button class="btn primary" autofocus>Close</button></form>
+  </dialog>
+</template>
+<template data-row="1" data-status="not_started">
+<li>
+      <a href="./material/1/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF</span>
+          <span class="headline">Welcome to Acme Demo Co.</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="1" data-status="viewed">
+<li>
+      <a href="./material/1/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF</span>
+          <span class="headline">Welcome to Acme Demo Co.</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="1" data-status="completed">
+<li>
+      <a href="./material/1/" class="tile cl-row type-pdf is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF</span>
+          <span class="headline">Welcome to Acme Demo Co.</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="2" data-status="not_started">
+<li>
+      <a href="./material/2/" class="tile cl-row type-image">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Image</span>
+          <span class="headline">Office floor plan</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="2" data-status="viewed">
+<li>
+      <a href="./material/2/" class="tile cl-row type-image">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Image</span>
+          <span class="headline">Office floor plan</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="2" data-status="completed">
+<li>
+      <a href="./material/2/" class="tile cl-row type-image is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Image</span>
+          <span class="headline">Office floor plan</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="3" data-status="not_started">
+<li>
+      <a href="./material/3/" class="tile cl-row type-video">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Video</span>
+          <span class="headline">Meet the team (video)</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="3" data-status="viewed">
+<li>
+      <a href="./material/3/" class="tile cl-row type-video">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Video</span>
+          <span class="headline">Meet the team (video)</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="3" data-status="completed">
+<li>
+      <a href="./material/3/" class="tile cl-row type-video is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Video</span>
+          <span class="headline">Meet the team (video)</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="4" data-status="not_started">
+<li>
+      <a href="./material/4/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Employee handbook check</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="4" data-status="viewed">
+<li>
+      <a href="./material/4/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Employee handbook check</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="4" data-status="completed">
+<li>
+      <a href="./material/4/" class="tile cl-row type-pdf is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Employee handbook check</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="4" data-status="locked">
+<li>
+      <div class="tile cl-row locked" aria-disabled="true">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Employee handbook check</span>
+        </span>
+        <span class="st is-locked"><span class="mk is-locked" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span>Locked · complete the rest of this chapter first</span></span>
+      </div>
+      </li>
+</template>
+<template data-row="5" data-status="not_started">
+<li>
+      <a href="./material/5/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Passwords &amp; phishing basics</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="5" data-status="viewed">
+<li>
+      <a href="./material/5/" class="tile cl-row type-pdf">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Passwords &amp; phishing basics</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="5" data-status="completed">
+<li>
+      <a href="./material/5/" class="tile cl-row type-pdf is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">PDF · Quiz</span>
+          <span class="headline">Passwords &amp; phishing basics</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="6" data-status="not_started">
+<li>
+      <a href="./material/6/" class="tile cl-row type-link">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Link</span>
+          <span class="headline">Phishing explained (further reading)</span>
+        </span>
+        <span class="st is-new"><span class="mk is-new" aria-hidden="true"></span><span>Not started</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="6" data-status="viewed">
+<li>
+      <a href="./material/6/" class="tile cl-row type-link">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Link</span>
+          <span class="headline">Phishing explained (further reading)</span>
+        </span>
+        <span class="st is-viewed"><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span><span>In progress</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+<template data-row="6" data-status="completed">
+<li>
+      <a href="./material/6/" class="tile cl-row type-link is-done">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </span>
+        <span class="txt">
+          <span class="kicker">Link</span>
+          <span class="headline">Phishing explained (further reading)</span>
+        </span>
+        <span class="st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Completed</span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      </li>
+</template>
+</body>
+</html>

@@ -1,0 +1,11 @@
+/* What the demo adds to the app's own stylesheet. Colours and radii come from the app's variables. */
+
+/* A page is saved in one state. Hide it until demo.js has set the visitor's own state, so nothing jumps.
+   If the script never runs, the page appears by itself after 3 seconds. */
+.demo-pending .wrap{visibility:hidden;animation:demo-reveal 0s 3s forwards}
+@keyframes demo-reveal{to{visibility:visible}}
+
+.demo-note{max-width:1000px;margin:28px auto 0;padding:14px 0 6px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;
+  font-size:13px;color:var(--muted)}
+.demo-note p{margin:0}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="demo-pending" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in — Onboard</title>
+  <link rel="stylesheet" href="../static/css/app.css">
+  <link rel="icon" href="../demo/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../demo/demo.css">
+  <noscript><style>.demo-pending .wrap{visibility:visible;animation:none}</style></noscript>
+  <script type="module" src="../demo/demo.js"></script>
+</head>
+<body data-page="login" data-material="">
+  <div class="wrap">
+  <main class="login">
+  <div class="card login-shell">
+    <section class="login-side" aria-labelledby="login-title">
+      <i class="ls1" aria-hidden="true"></i><i class="ls2" aria-hidden="true"></i>
+      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Onboard</div>
+      <div>
+        <p class="kicker">New joiner portal</p>
+        <h1 class="title" id="login-title">Welcome <em>Onboard</em></h1>
+      </div>
+      <p class="login-lede">Your first weeks, one checklist. Read, watch, and pass short quizzes at your own pace.</p>
+      <ul class="login-steps" aria-label="What to expect">
+        <li><span class="tick" aria-hidden="true"></span><div><b>Read the handbook</b><span>PDFs and links</span></div></li>
+        <li><span class="tick" aria-hidden="true"></span><div><b>Watch the welcome videos</b><span>Short and to the point</span></div></li>
+        <li><span class="tick" aria-hidden="true"></span><div><b>Pass the quizzes</b><span>Retake anytime until you pass</span></div></li>
+      </ul>
+    </section>
+    <form id="login-form" class="login-form" data-action="start">
+      <h2>Try the demo</h2>
+      <p class="login-hint">No account needed. Your progress stays in this browser.</p>
+      <button class="btn primary" type="submit">Start the demo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  </main>
+  <div id="login-loading" hidden>
+    <div class="wrap">
+      <div class="ld-ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="track" cx="60" cy="60" r="54"/>
+          <circle class="fill"  cx="60" cy="60" r="54"/>
+        </svg>
+        <div class="orbit" aria-hidden="true"><i></i></div>
+        <div class="orbit" aria-hidden="true"><i></i></div>
+        <div class="mark" aria-hidden="true">O</div>
+      </div>
+      <div class="brand">Onboard</div>
+      <p class="msg" role="status">Signing you in…</p>
+    </div>
+  </div>
+  </div>
+<footer class="demo-note">
+  <p>Demo with sample data. The full app runs on Django, PostgreSQL and MinIO.</p>
+  <noscript><p>This demo needs JavaScript.</p></noscript>
+  <button class="btn ghost sm" type="button" data-reset>Reset demo</button>
+</footer>
+</body>
+</html>

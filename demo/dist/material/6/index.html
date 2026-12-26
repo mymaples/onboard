@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" class="demo-pending" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phishing explained (further reading) — Onboard</title>
+  <link rel="stylesheet" href="../../static/css/app.css">
+  <script src="../../static/js/material.js"></script>
+  <link rel="icon" href="../../demo/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../demo/demo.css">
+  <noscript><style>.demo-pending .wrap{visibility:visible;animation:none}</style></noscript>
+  <script type="module" src="../../demo/demo.js"></script>
+</head>
+<body data-page="material" data-material="6">
+  <div class="wrap">
+  <header class="topbar" style="--p:0.833">
+  <span class="me">
+    <span class="avatar" aria-hidden="true">BO</span>
+    <span class="ident">
+      <span class="who">Ben Okafor</span>
+      <span class="mail">ben@example.com</span>
+    </span>
+  </span>
+  <span class="spacer"></span>
+  <span class="rail" aria-hidden="true"><i></i></span>
+  <span class="chip">
+    <svg class="mini" viewBox="0 0 22 22" aria-hidden="true"><circle class="trk" cx="11" cy="11" r="9"/><circle class="arc" cx="11" cy="11" r="9" pathLength="100"/></svg>
+    <span class="count">5 of 6 complete</span><span class="short" aria-hidden="true">5/6</span>
+  </span>
+  <form data-action="logout" class="m-0">
+    <button class="btn sm out" type="submit" aria-label="Log out">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span class="lbl">Log out</span>
+    </button>
+  </form>
+</header>
+  <div class="card mt-banner">
+    <i class="mt-s1" aria-hidden="true"></i><i class="mt-s2" aria-hidden="true"></i>
+    <div class="mt-btop">
+      <a class="btn ghost sm" href="../../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Checklist</a>
+      <span class="mt-crumb">Chapter 2 · Security awareness</span>
+    </div>
+    <div class="mt-main type-link">
+      <span class="ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+      </span>
+      <div>
+        <p class="kicker">Web page</p>
+        <h1 class="title">Phishing explained (further reading)</h1>
+      </div>
+      <span class="tag todo">In progress</span>
+    </div>
+  </div>
+  <section class="card mt-view" aria-label="Phishing explained (further reading)">
+      <iframe src="https://en.wikipedia.org/wiki/Phishing" title="Phishing explained (further reading)" allowfullscreen class="mt-frame"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-presentation"
+              referrerpolicy="strict-origin-when-cross-origin"
+              data-gate="frame"></iframe>
+  </section>
+  <div class="mt-dock" role="region" aria-label="Finish this item">
+    <form data-action="complete" class="mt-form">
+      <div class="mt-st">
+        <span id="mc-hint" class="mt-msg is-new" role="status"><span class="mk is-new" aria-hidden="true"></span>
+          <span aria-hidden="true">Loading the page</span>
+          <span class="mc-dots">
+            <svg viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+            <svg viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+            <svg viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+          </span>
+          <span class="sr-only">Loading, Mark complete enables once the page has loaded</span>
+        </span>
+        <span id="mc-ready" class="mt-msg" role="status" hidden><span class="mk is-viewed" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span>Reviewed · ready to mark complete</span>
+        <span id="mc-failed" class="mt-msg is-error" hidden><span class="mk is-error" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v8.5M12 19h.01"/></svg></span>File unavailable · please contact HR</span>
+      </div>
+      <button type="submit" id="mc-btn" class="btn primary" disabled aria-describedby="mc-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mark complete</button>
+    </form>
+  </div>
+  </div>
+<footer class="demo-note">
+  <p>Demo with sample data. The full app runs on Django, PostgreSQL and MinIO.</p>
+  <noscript><p>This demo needs JavaScript.</p></noscript>
+  <button class="btn ghost sm" type="button" data-reset>Reset demo</button>
+</footer>
+<template id="t-chip-done">
+    <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    <span>All done<span class="sr-only"> · 6 of 6 complete</span></span>
+</template>
+<template id="t-done-tag">
+<span class="tag done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Completed</span>
+</template>
+<template id="t-done-dock">
+<div class="mt-dock" role="region" aria-label="Finish this item">
+    <p class="mt-st is-done"><span class="mk is-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Completed</p>
+    <a class="btn ghost" href="../../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Back to checklist</a>
+  </div>
+</template>
+</body>
+</html>

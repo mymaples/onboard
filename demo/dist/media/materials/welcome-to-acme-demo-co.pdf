@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 205 >>
+stream
+BT
+/F1 24 Tf
+72 720 Td
+(Welcome to Acme Demo Co.) Tj
+/F1 14 Tf
+0 -26 Td () Tj
+0 -26 Td (This is sample onboarding content for the demo.) Tj
+0 -26 Td (Scroll to the last page to unlock Mark complete.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 219 >>
+stream
+BT
+/F1 24 Tf
+72 720 Td
+(Your first week) Tj
+/F1 14 Tf
+0 -26 Td () Tj
+0 -26 Td (Day 1: laptop, badge and accounts.) Tj
+0 -26 Td (Day 2: meet your team and buddy.) Tj
+0 -26 Td (Day 3-5: work through this checklist.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 209 >>
+stream
+BT
+/F1 24 Tf
+72 720 Td
+(Who to ask) Tj
+/F1 14 Tf
+0 -26 Td () Tj
+0 -26 Td (HR questions: hr@example.com) Tj
+0 -26 Td (IT help desk: it@example.com) Tj
+0 -26 Td () Tj
+0 -26 Td (That's it - welcome aboard!) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000000509 00000 n 
+0000000635 00000 n 
+0000000905 00000 n 
+0000001031 00000 n 
+0000001291 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1361
+%%EOF
