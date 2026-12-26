@@ -35,13 +35,17 @@ The app runs as four Docker Compose services on one host. The frontend is Django
 
 ---
 
+## Static demo (no server)
+
+[`demo/`](demo) holds a clickable demo of the new joiner's side, with sample data and no backend. `demo/dist/` is the finished site and can be copied to any static host. See [`demo/README.md`](demo/README.md).
+
 ## Quick start (local demo)
 
 Requires Docker Engine with the Compose v2 plugin and free ports **8001** and **127.0.0.1:9001**.
 
 ```bash
-git clone https://github.com/mymaples/onboard-demo.git
-cd onboard-demo
+git clone https://github.com/mymaples/onboard.git
+cd onboard
 cp .env.example .env
 ```
 
